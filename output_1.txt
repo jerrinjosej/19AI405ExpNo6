@@ -1,0 +1,38 @@
+Optimal self-play
+X -> (0, 0); score=0; nodes=549946; cutoffs=0
+X . .
+. . .
+. . .
+O -> (1, 1); score=0; nodes=59705; cutoffs=0
+X . .
+. O .
+. . .
+X -> (0, 1); score=0; nodes=7332; cutoffs=0
+X X .
+. O .
+. . .
+O -> (0, 2); score=0; nodes=935; cutoffs=0
+X X O
+. O .
+. . .
+X -> (2, 0); score=0; nodes=198; cutoffs=0
+X X O
+. O .
+X . .
+O -> (1, 0); score=0; nodes=47; cutoffs=0
+X X O
+O O .
+X . .
+X -> (1, 2); score=0; nodes=14; cutoffs=0
+X X O
+O O X
+X . .
+O -> (2, 1); score=0; nodes=5; cutoffs=0
+X X O
+O O X
+X O .
+X -> (2, 2); score=0; nodes=2; cutoffs=0
+X X O
+O O X
+X O X
+Result: Draw
